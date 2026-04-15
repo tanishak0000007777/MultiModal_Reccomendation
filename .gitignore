@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+
+# DATA (VERY IMPORTANT)
+data/
+*.csv
+*.npy
+
+# MODELS
+checkpoints/
